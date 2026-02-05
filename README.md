@@ -47,10 +47,12 @@ DATA SCIENCE FOUNDATIONS
 REPOSITORY STRUCTURE
 
 learn-python-zero-to-solid/
-├── learn_python_zero_to_solid.py
-├── README.md
-├── requirements.txt
-└── .gitignore
+  ├── learn_python_zero_to_solid.py
+  ├── README.md
+  ├── EXERCISES.md
+  ├── EXERCISES_SOLUTIONS.py
+  ├── requirements.txt
+  └── .gitignore
 
 ---------------------------------------------------------------------
 
