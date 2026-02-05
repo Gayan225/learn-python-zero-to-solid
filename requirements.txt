@@ -1,0 +1,65 @@
+# -------------------------------------------------
+# Core Python utilities
+# -------------------------------------------------
+pip
+setuptools
+wheel
+
+# -------------------------------------------------
+# Numerical computing
+# -------------------------------------------------
+numpy
+scipy
+
+# -------------------------------------------------
+# Data manipulation & analysis
+# -------------------------------------------------
+pandas
+pyarrow
+
+# -------------------------------------------------
+# Visualization
+# -------------------------------------------------
+matplotlib
+seaborn
+
+# -------------------------------------------------
+# Machine Learning (future roadmap)
+# -------------------------------------------------
+scikit-learn
+joblib
+
+# -------------------------------------------------
+# Jupyter / Interactive learning
+# -------------------------------------------------
+jupyter
+notebook
+ipykernel
+
+# -------------------------------------------------
+# Data I/O formats
+# -------------------------------------------------
+openpyxl      # Excel (.xlsx)
+xlrd          # Legacy Excel
+h5py          # HDF5
+tables        # PyTables
+
+# -------------------------------------------------
+# Utilities & quality-of-life
+# -------------------------------------------------
+tqdm          # Progress bars
+rich          # Better terminal output
+python-dateutil
+pytz
+
+# -------------------------------------------------
+# Optional (future extensions – commented out)
+# -------------------------------------------------
+# statsmodels      # Advanced statistics
+# plotly           # Interactive plots
+# torch            # Deep learning
+# torchvision
+# torchaudio
+# tensorflow
+# xgboost
+# lightgbm
